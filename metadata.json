@@ -1,0 +1,6 @@
+{
+  "name": "Sendas",
+  "description": "Mapa offline con descarga de regiones, grabación de ruta en tiempo real y guía de regreso al punto de inicio sin conexión.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

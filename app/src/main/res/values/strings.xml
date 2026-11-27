@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Sendas</string>
+    <string name="nav_map">Mapa</string>
+    <string name="nav_trails">Rutas</string>
+    <string name="nav_regions">Regiones</string>
+
+    <string name="status_offline_forced">Modo offline</string>
+    <string name="status_no_internet">Sin conexión</string>
+    <string name="status_online">En línea</string>
+
+    <string name="action_start_trail">Marcar camino</string>
+    <string name="action_add_waypoint">Hito</string>
+    <string name="action_return_to_start">Volver al inicio</string>
+    <string name="action_finish_trail">Finalizar</string>
+    <string name="action_download_zone">Descargar zona</string>
+    <string name="action_grant_location">Activar GPS</string>
+
+    <string name="notif_channel_name">Grabación de ruta</string>
+    <string name="notif_channel_desc">Mantiene el registro GPS de tu camino de regreso mientras caminas.</string>
+    <string name="notif_recording_title">Marcando tu camino</string>
+    <string name="notif_returning_title">Guiando de regreso al inicio</string>
+</resources>
